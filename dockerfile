@@ -1,4 +1,4 @@
-FROM python:3.1.11.0a6-alpine3.15
+FROM python:3.15.0b2-alpine3.23
 WORKDIR /code
 COPY requirements.txt /code 
 RUN pip install -r requirements.txt --no-cache-dir
